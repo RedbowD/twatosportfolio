@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twatosphere</title>
+<meta name="description" content="Portfolio site for Twatosphere, a small programming team that builds deliberately dumb projects like a gambling site.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Twatosphere">
+<meta property="og:description" content="A small programming team that builds dumb stuff on purpose. Like a gambling site where the house always wins.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Twatosphere logo: a white outlined letter T on a black background">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(function () {
+  document.documentElement.className += ' js';
+  try {
+    var saved = localStorage.getItem('twatos-theme');
+    if (saved === 'light' || saved === 'dark') {
+      document.documentElement.dataset.theme = saved;
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body id="page-top">
+
+<a class="skip-link" href="#top">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#page-top">~/twatosphere</a>
+    <nav aria-label="Main">
+      <a href="#projects">/projects</a>
+      <a href="#team">/team</a>
+      <a href="#contact">/contact</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" hidden>mode: dark</button>
+      <script>(function () { var b = document.getElementById('theme-toggle'); b.textContent = 'mode: ' + document.documentElement.dataset.theme; b.hidden = false; })();</script>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="strip">Trusted by 0 Fortune 500 companies, 0 lawyers and 0 regulators.</div>
+
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <div class="file-crumb"><span>twatosphere/index.html</span><span class="dim">UTF-8</span></div>
+      <h1 id="hero-title" data-typewriter="We build dumb stuff on purpose." aria-label="We build dumb stuff on purpose.">We build dumb stuff on purpose.</h1>
+      <p class="lead">Twatosphere is a small programming team. We make things nobody asked for, like a gambling website. Here’s everything so far.</p>
+      <div class="actions">
+        <a class="btn solid" href="#projects">See the projects</a>
+        <a class="btn" href="#team">Meet the team</a>
+      </div>
+    </div>
+
+    <div class="term" id="term">
+      <div class="term-bar">
+        <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>bash: ~/twatosphere (type help)</span>
+      </div>
+      <div class="term-body" id="body">
+        <pre id="out" aria-live="polite" aria-atomic="false" aria-relevant="additions"><span class="cmd">$ whoami</span>
+twatosphere
+
+<span class="cmd">$ ls projects/</span>
+twatos-tools/  hope-sphere/  project-03/
+
+<span class="cmd">$ cat winnings.txt</span>
+$0.00
+
+<span class="cmd">$ git log --oneline -1</span>
+a3f9c1e fix: make it lose more
+</pre>
+        <form class="prompt" id="form" autocomplete="off">
+          <label class="sr-only" for="cmd">Command</label>
+          <span class="prompt-sigil" aria-hidden="true">$</span>
+          <input id="cmd" name="cmd" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="type help…">
+        </form>
+      </div>
+      <div class="term-foot">
+        <span><kbd>tab</kbd> complete</span>
+        <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> history</span>
+        <span><kbd>help</kbd> commands</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="projects">
+    <div class="sec-head">
+      <div class="sec-title">
+        <h2>projects/</h2>
+        <p class="dim">Newest first. Quality varies.</p>
+      </div>
+      <div class="proj-progress" aria-label="Project progress: 1 of 3 shipped">
+        <span class="proj-progress-label">1/3 shipped</span>
+        <span class="proj-progress-bar" aria-hidden="true">
+          <span class="seg is-done"></span>
+          <span class="seg is-active" style="--p: 64%"></span>
+          <span class="seg is-planned"></span>
+        </span>
+      </div>
+    </div>
+    <ul class="list project-list" role="list">
+      <li class="row" data-status="done">
+        <div class="gutter" aria-hidden="true"><span class="pipe-num">01</span><span class="pipe-node"></span></div>
+        <div class="name"><span class="project-name"><span class="scramble" data-scramble="twatos-tools" aria-hidden="true">twatos-tools</span><span class="slash" aria-hidden="true">/</span><span class="sr-only">twatos-tools/</span></span><span class="tag tag-live">live</span></div>
+        <div class="desc">
+          <p>A heap of small, slightly silly tools. Pick one, use it, forget we existed.</p>
+          <pre class="code">use(tool); forget(us);</pre>
+        </div>
+        <div class="res">Tools used: 1.<br>Tools remembered: 0.</div>
+        <div class="links"><a href="https://ryyydevlog.github.io/Twatosphere-tool/" target="_blank" rel="noopener noreferrer">demo<span class="sr-only"> of Twatos Tools (opens in a new tab)</span></a></div>
+      </li>
+
+      <li class="row" data-status="active" data-prev-status="done">
+        <div class="gutter" aria-hidden="true"><span class="pipe-num">02</span><span class="pipe-node"></span></div>
+        <div class="name"><span class="project-name"><span class="scramble" data-scramble="hope-sphere" aria-hidden="true">hope-sphere</span><span class="slash" aria-hidden="true">/</span><span class="sr-only">hope-sphere/</span></span><span class="tag tag-wip">wip</span></div>
+        <div class="desc">
+          <p>Even dumb people can give you hope. Write a few kind words to a stranger and send them around the globe. Not finished, and still an offline mockup.</p>
+          <pre class="code">if (someoneDumb) { hope += 1; }</pre>
+        </div>
+        <div class="res">hope loaded: 64%<span class="hope-bar" style="--p: 64%" aria-hidden="true"></span></div>
+        <div class="links"><a href="https://krazyerz.github.io/hope-sphere/" target="_blank" rel="noopener noreferrer">demo<span class="sr-only"> of hope-sphere (opens in a new tab)</span></a></div>
+      </li>
+
+      <li class="row" data-status="planned" data-prev-status="active">
+        <div class="gutter" aria-hidden="true"><span class="pipe-num">03</span><span class="pipe-node"></span></div>
+        <div class="name"><span class="project-name"><span class="scramble" data-scramble="project-03" aria-hidden="true">project-03</span><span class="slash" aria-hidden="true">/</span><span class="sr-only">project-03/</span></span><span class="tag tag-wip">wip</span></div>
+        <div class="desc">
+          <p>Reserved for whatever terrible idea wins the next Friday night call.</p>
+        </div>
+        <div class="res">Still in the whiteboard phase.</div>
+        <div class="links"><span class="dim">in progress</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap block" id="team">
+    <div class="sec-head">
+      <h2>git blame</h2>
+      <p class="dim">Everyone who has pushed to main.</p>
+    </div>
+    <ul class="list team-list" role="list">
+      <li class="person">
+        <div class="gutter" aria-hidden="true">01</div>
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M4 14H14V4M50 4V14H60M4 50H14V60M50 60V50H60" stroke="currentColor" stroke-width="1.5"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">KP</text>
+          </svg>
+        </div>
+        <div class="who">
+          <b class="member-name"><span class="scramble" data-scramble="KrazyPaan" aria-hidden="true">KrazyPaan</span><span class="sr-only">KrazyPaan</span></b>
+          <span class="dim role">Krazy enough to recruit random mfs.</span>
+        </div>
+        <div class="stat"><span class="stat-label">bugs introduced:</span> <span class="stat-val">19</span></div>
+      </li>
+
+      <li class="person">
+        <div class="gutter" aria-hidden="true">02</div>
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="32" y1="4" x2="32" y2="12" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="32" y1="52" x2="32" y2="60" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="4" y1="32" x2="12" y2="32" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="52" y1="32" x2="60" y2="32" stroke="currentColor" stroke-width="1.5"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">SH</text>
+          </svg>
+        </div>
+        <div class="who">
+          <b class="member-name"><span class="scramble" data-scramble="Shikii" aria-hidden="true">Shikii</span><span class="sr-only">Shikii</span></b>
+          <span class="dim role">Irrational Programmer</span>
+        </div>
+        <div class="stat"><span class="stat-label">commits reverted:</span> <span class="stat-val">78</span></div>
+      </li>
+
+      <li class="person">
+        <div class="gutter" aria-hidden="true">03</div>
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M4 16L16 4M48 60L60 48" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="10" y="10" width="44" height="44" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">RD</text>
+          </svg>
+        </div>
+        <div class="who">
+          <b class="member-name"><span class="scramble" data-scramble="RedbowD" aria-hidden="true">RedbowD</span><span class="sr-only">RedbowD</span></b>
+          <span class="dim role">Wild anime foxgirl</span>
+        </div>
+        <div class="stat"><span class="stat-label">berry consumed:</span> <span class="stat-val">16K</span></div>
+      </li>
+
+      <li class="person">
+        <div class="gutter" aria-hidden="true">04</div>
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="11" cy="11" r="2" fill="currentColor"/>
+            <circle cx="53" cy="11" r="2" fill="currentColor"/>
+            <circle cx="11" cy="53" r="2" fill="currentColor"/>
+            <circle cx="53" cy="53" r="2" fill="currentColor"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">IP</text>
+          </svg>
+        </div>
+        <div class="who">
+          <b class="member-name"><span class="scramble" data-scramble="ImmaPotato" aria-hidden="true">ImmaPotato</span><span class="sr-only">ImmaPotato</span></b>
+          <span class="dim role">A human(?)</span>
+        </div>
+        <div class="stat"><span class="stat-label">potatoes eaten:</span> <span class="stat-val">7723</span></div>
+      </li>
+
+      <li class="person">
+        <div class="gutter" aria-hidden="true">05</div>
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 12H22M12 12V22M52 52H42M52 52V42" stroke="currentColor" stroke-width="1.5"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">FK</text>
+          </svg>
+        </div>
+        <div class="who">
+          <b class="member-name"><span class="scramble" data-scramble="Feiko" aria-hidden="true">Feiko</span><span class="sr-only">Feiko</span></b>
+          <span class="dim role">selfish? are you sell fish?</span>
+        </div>
+        <div class="stat"><span class="stat-label">money corrupted:</span> <span class="stat-val">19M</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Want us to build something dumb?</h2>
+      <p>No form. Email us what you want built, your budget and your deadline at twatosterminal@gmail.com.</p>
+      <div class="contact-actions">
+        <a class="btn" id="mail-btn" href="mailto:twatosterminal@gmail.com?subject=Commission%20request%3A%20build%20something%20dumb">Request a commission</a>
+        <button type="button" class="btn ghost" id="copy-mail">Copy address</button>
+        <a class="mail-alt" id="mail-alt" href="mailto:twatosterminal@gmail.com?subject=Commission%20request%3A%20build%20something%20dumb" hidden>Use your own mail app</a>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <ul class="socials" role="list" aria-label="Social media">
+        <li><a href="https://www.youtube.com/@twatossphere" target="_blank" rel="noopener noreferrer">YouTube <span class="handle">@twatossphere</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.tiktok.com/@twatosterminal" target="_blank" rel="noopener noreferrer">TikTok <span class="handle">@twatosterminal</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Twatosphere. Please don’t bet real money on anything here. Exit code 0.</span>
+    <a href="#page-top">cd ~<span class="sr-only"> (back to top)</span></a>
+  </div>
+</footer>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
